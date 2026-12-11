@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Eddie John — AI App Builder and Consultant</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;700;900&amp;family=Instrument+Serif:ital@0;1&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0B0B0C}
+a{color:#D4FF3A}a:hover{color:#ffffff}
+@keyframes ej-marq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes ej-spin{to{transform:rotate(360deg)}}
+@keyframes ej-pulse{0%,100%{opacity:1}50%{opacity:.35}}
+@keyframes ej-bx{from{left:0}to{left:calc(100% - 240px)}}
+@keyframes ej-by{from{top:40px}to{top:calc(100% - 400px)}}
+@keyframes ej-roll{0%,100%{transform:rotate(-10deg)}50%{transform:rotate(10deg)}}
+
+@keyframes ej-f{0%{opacity:1;transform:rotateY(0);filter:blur(0)}8%{opacity:1;transform:rotateY(-18deg);filter:blur(0)}16.67%{opacity:.5;transform:rotateY(-34deg);filter:blur(1.5px)}25%{opacity:0;transform:rotateY(-50deg);filter:blur(3px)}75%{opacity:0;transform:rotateY(50deg);filter:blur(3px)}83.33%{opacity:.5;transform:rotateY(34deg);filter:blur(1.5px)}92%{opacity:1;transform:rotateY(18deg);filter:blur(0)}100%{opacity:1;transform:rotateY(0);filter:blur(0)}}
+@keyframes ej-tw{0%,100%{opacity:.25}50%{opacity:1}}
+@keyframes ej-shoot{0%,88%{transform:translate(0,0) rotate(-25deg);opacity:0}90%{opacity:1}100%{transform:translate(-700px,330px) rotate(-25deg);opacity:0}}
+.ej-sp{position:absolute;left:-260px;top:40%;width:230px;height:357px;background-repeat:no-repeat;background-size:5750px 2856px;filter:drop-shadow(0 0 40px rgba(212,255,58,.18))}
+.ej-hd{position:absolute;left:-260px;top:40%;width:230px;height:364px;filter:drop-shadow(0 0 40px rgba(212,255,58,.18))}
+.ej-m0{animation:ej-lr 10s linear both}.ej-m1{animation:ej-rl 10s linear both}
+.ej-vA{background-image:url(./assets/e24c04438d442ff0496f1040d71f0af4.webp)}.ej-vB{background-image:url(./assets/f022136b6fbe5ce6738f9604078f6f77.webp)}
+.ej-s0{animation:ej-lr 10s linear both,ej-sxa 2.5s steps(25) 4 both,ej-y0 10s steps(4) both}
+.ej-s1{animation:ej-rl 10s linear both,ej-sxb 2.5s steps(25) 4 both,ej-y1 10s steps(4) both}
+@keyframes ej-sxa{from{background-position-x:0}to{background-position-x:-5750px}}@keyframes ej-sxb{from{background-position-x:0}to{background-position-x:-5750px}}
+@keyframes ej-y0{from{background-position-y:0}to{background-position-y:-1428px}}@keyframes ej-y1{from{background-position-y:-1428px}to{background-position-y:-2856px}}
+@keyframes ej-lr{from{left:-260px;top:58%;transform:rotate(-8deg)}50%{top:24%}to{left:calc(100% + 40px);top:42%;transform:rotate(8deg)}}
+@keyframes ej-rl{from{left:calc(100% + 40px);top:30%;transform:rotate(8deg)}50%{top:58%}to{left:-260px;top:26%;transform:rotate(-8deg)}}
+.ej-bx{position:absolute;top:0;bottom:0;left:0;width:240px;animation:ej-bx 29s linear infinite alternate}
+.ej-by{position:absolute;left:0;top:80px;animation:ej-by 19s linear infinite alternate}
+.ej-roll{animation:ej-roll 14s ease-in-out infinite}
+.ej-f{animation:ej-f 18s linear infinite;will-change:transform,opacity}.ej-f2{animation-delay:-15s}.ej-f3{animation-delay:-12s}.ej-f4{animation-delay:-9s}.ej-f5{animation-delay:-6s}.ej-f6{animation-delay:-3s}
+.ej-star{position:absolute;border-radius:50%;background:#fff;animation:ej-tw 3.5s ease-in-out infinite}
+.ej-shoot{position:absolute;right:8%;top:6%;width:160px;height:2px;background:linear-gradient(90deg,#fff,transparent);animation:ej-shoot 9s ease-in infinite}
+.ej-marq{animation:ej-marq 28s linear infinite}
+.ej-spin{animation:ej-spin 22s linear infinite}
+.ej-pulse{animation:ej-pulse 1.6s ease-in-out infinite}
+.ej-card{transition:transform .35s cubic-bezier(.2,.8,.2,1),background .35s,color .35s}
+.ej-card:hover{transform:translateY(-8px) rotate(-1deg);background:#D4FF3A;color:#0B0B0C}
+.ej-card:hover .ej-dim{color:#0B0B0C}
+.ej-glass{background:linear-gradient(135deg,rgba(255,255,255,.16),rgba(255,255,255,.04));backdrop-filter:blur(20px) saturate(180%) brightness(1.1);-webkit-backdrop-filter:blur(20px) saturate(180%) brightness(1.1);border:1px solid rgba(255,255,255,.22);box-shadow:0 8px 32px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.45),inset 0 -1px 0 rgba(255,255,255,.1),inset 1px 0 0 rgba(255,255,255,.15),inset -1px 0 0 rgba(255,255,255,.08)}
+.ej-glass::before{content:"";position:absolute;inset:1px 1px 50% 1px;border-radius:999px;background:linear-gradient(to bottom,rgba(255,255,255,.28),rgba(255,255,255,0));pointer-events:none;z-index:1}
+.ej-gpill{position:absolute;top:6px;left:6px;height:calc(100% - 12px);border-radius:999px;background:linear-gradient(135deg,rgba(212,255,58,.38),rgba(212,255,58,.12));border:1px solid rgba(212,255,58,.55);box-shadow:0 4px 16px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.55);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);transition:transform .45s cubic-bezier(.34,1.56,.64,1),opacity .3s;z-index:0}
+.ej-glink{position:relative;z-index:2;display:flex;align-items:center;justify-content:center;min-height:40px;padding:0 18px;border-radius:999px;text-decoration:none;font-size:14px;font-weight:600;letter-spacing:-.01em;white-space:nowrap;transition:color .25s,transform .15s}
+.ej-vers{background:linear-gradient(135deg,rgba(255,255,255,.12),rgba(255,255,255,.03));backdrop-filter:blur(16px) saturate(160%);-webkit-backdrop-filter:blur(16px) saturate(160%);border:1px solid rgba(255,255,255,.16);box-shadow:0 6px 24px rgba(0,0,0,.3),inset 0 1px 0 rgba(255,255,255,.3)}
+.ej-vlink{display:inline-flex;align-items:center;gap:7px;min-height:32px;padding:0 14px;border-radius:999px;font-size:12px;font-weight:600;text-decoration:none;white-space:nowrap;transition:background .2s,color .2s}
+.ej-von{background:#D4FF3A;color:#0B0B0C}.ej-von:hover{color:#0B0B0C}.ej-voff{color:rgba(242,240,234,.45);border:1px dashed rgba(255,255,255,.18)}.ej-vgo{color:#F2F0EA;border:1px solid rgba(255,255,255,.22)}.ej-vgo:hover{color:#D4FF3A;border-color:#D4FF3A}
+.ej-glink:hover{color:#fff!important}.ej-glink:active{transform:scale(.96)}
+@media (max-width:640px){.ej-navrow{grid-template-columns:1fr auto!important;padding:12px 16px!important}.ej-navrow>span{display:none}.ej-glass{order:3;grid-column:1 / -1;width:100%}.ej-glink{padding:0 6px;font-size:12px}}
+
+.ej-3dw{text-shadow:1px 1px 0 #D9D7D0,2px 2px 0 #C4C2BA,3px 3px 0 #AEACA4,4px 4px 0 #97958E,5px 5px 0 #807E78,6px 6px 0 #6A6863,7px 7px 0 #54534F,8px 8px 0 #3F3E3B,10px 14px 24px rgba(0,0,0,.55),0 0 40px rgba(0,0,0,.25)}
+.ej-3dl{text-shadow:1px 1px 0 #BFE634,2px 2px 0 #AACD2C,3px 3px 0 #95B425,4px 4px 0 #809B1F,5px 5px 0 #6C831A,6px 6px 0 #596B15,7px 7px 0 #475511,8px 8px 0 #36400D,10px 14px 24px rgba(0,0,0,.55),0 0 40px rgba(0,0,0,.25)}
+.ej-shot{transition:transform .6s cubic-bezier(.2,.8,.2,1)}.ej-card:hover .ej-shot{transform:scale(1.06)}
+.ej-btn{transition:transform .2s,background .2s,color .2s}
+.ej-btn:hover{transform:translateY(-3px);background:#ffffff;color:#0B0B0C}
+.ej-row:hover{background:#151517}
+input,textarea{font:inherit}
+@supports (animation-timeline: view()){
+.ej-prog{animation:ej-prog linear both;animation-timeline:scroll(root)}
+.ej-ps,.ej-pp,.ej-pa,.ej-ph,.ej-warp{animation:linear both;animation-timeline:scroll(root);animation-range:0 100vh}
+.ej-ps{animation-name:ej-ps}.ej-warp{animation-name:ej-warp;transform-origin:50% 0}.ej-pp{animation-name:ej-pp}.ej-pa{animation-name:ej-pa}.ej-ph{animation-name:ej-ph}
+.ej-rev,.ej-rise,.ej-slide,.ej-grow{animation:ease-out both;animation-timeline:view();animation-range:entry 0% cover 35%}
+.ej-rev{animation-name:ej-rev}.ej-rise{animation-name:ej-rise}.ej-slide{animation-name:ej-slide}.ej-grow{animation-name:ej-grow}
+.ej-tilt{animation:ej-tilt linear both;animation-timeline:view()}
+.ej-fly{animation:ej-fly linear both;animation-timeline:view();animation-range:entry 0% exit 30%}
+.ej-chute{animation:ej-chute linear both;animation-timeline:view();animation-range:entry 0% cover 55%}
+.ej-fill{animation:ej-fill linear both;animation-timeline:view();animation-range:entry 10% cover 55%}
+}
+@keyframes ej-prog{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@keyframes ej-ps{to{transform:translateY(120px)}}
+@keyframes ej-warp{to{transform:scaleY(5);opacity:.8}}
+@keyframes ej-pp{to{transform:translateY(-260px) scale(1.3) rotate(-12deg)}}
+@keyframes ej-pa{to{transform:translateY(-260px) scale(.3);opacity:.4}}
+@keyframes ej-ph{to{transform:translateY(-60px) scale(.9);opacity:.1;filter:blur(8px)}}
+@keyframes ej-rev{from{opacity:0;transform:translateY(90px);clip-path:inset(0 0 100% 0)}to{opacity:1;transform:none;clip-path:inset(-20% 0 -20% 0)}}
+@keyframes ej-rise{from{opacity:0;transform:translateY(140px) rotate(5deg) scale(.88)}to{opacity:1;transform:none}}
+@keyframes ej-slide{from{opacity:0;transform:translateX(-160px)}to{opacity:1;transform:none}}
+@keyframes ej-grow{from{opacity:.2;transform:scale(.75);border-radius:240px}to{opacity:1;transform:none;border-radius:40px}}
+@keyframes ej-tilt{from{transform:rotate(4deg) scale(1.04)}to{transform:rotate(-7deg) scale(1.04)}}
+@keyframes ej-fill{to{color:#D4FF3A}}
+@keyframes ej-fly{from{transform:translateX(-420px) translateY(120px) rotate(-14deg)}to{transform:translateX(calc(100vw + 60px)) translateY(-160px) rotate(10deg)}}
+@keyframes ej-chute{0%{transform:translateY(-380px) rotate(-10deg)}40%{transform:translateY(-200px) rotate(8deg)}75%{transform:translateY(-50px) rotate(-5deg)}100%{transform:translateY(0) rotate(0)}}
+@media (prefers-reduced-motion:reduce){.ej-prog,.ej-warp,.ej-ps,.ej-pp,.ej-pa,.ej-ph,.ej-rev,.ej-rise,.ej-slide,.ej-grow,.ej-tilt,.ej-fill{animation:none}.ej-marq,.ej-spin,.ej-pulse,.ej-bx,.ej-by,.ej-roll,.ej-turn,.ej-star,.ej-shoot,.ej-fly,.ej-chute{animation:none}.ej-f{animation:none;opacity:0}.ej-f1{opacity:1}.ej-bx{left:62%}.ej-by{top:40px}.ej-sp,.ej-hd{animation:none!important;left:62%;top:14%}}
+</style>
+</helmet>
+<div style="background: #0B0B0C; color: #F2F0EA; font-family: Inter, system-ui, sans-serif; overflow: clip">
+
+<!-- NAV -->
+<!-- VERSION MENU -->
+<div style="display: flex; justify-content: center; padding: 8px 16px; background: #05060A; border-bottom: 1px solid rgba(255,255,255,.06)">
+<div class="ej-vers" role="group" aria-label="Site versions" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 4px; padding: 4px 4px 4px 14px; border-radius: 999px">
+<span style="font-size: 11px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(242,240,234,.6); margin-right: 6px">Versions</span>
+<a class="ej-vlink ej-von" href="Main.dc.html" aria-current="page"><span style="font-family: Unbounded, sans-serif; font-weight: 900">01</span> Space</a>
+<a class="ej-vlink ej-vgo" href="V2.dc.html"><span style="font-family: Unbounded, sans-serif; font-weight: 900">02</span> Classic</a>
+<a class="ej-vlink ej-vgo" href="V3.dc.html"><span style="font-family: Unbounded, sans-serif; font-weight: 900">03</span> Office</a>
+</div>
+</div>
+<nav style="position: sticky; top: 0; z-index: 10; background: linear-gradient(to bottom, rgba(5,6,10,.85), rgba(5,6,10,.35)); border-bottom: 1px solid rgba(255,255,255,.06)">
+<div class="ej-prog" aria-hidden="true" style="position: absolute; left: 0; bottom: -1px; width: 100%; height: 3px; background: #D4FF3A; transform-origin: left; transform: scaleX(0)"></div>
+<div class="ej-navrow" style="max-width: 1360px; margin: 0 auto; padding: 18px 32px; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; gap: 16px">
+<span aria-hidden="true"></span>
+<div class="ej-glass" style="position: relative; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); padding: 6px; border-radius: 999px; isolation: isolate">
+<span class="ej-gpill" aria-hidden="true" style="width: calc((100% - 12px) / 5); transform: translateX({{pillX}}); opacity: {{pillO}}"></span>
+<sc-for list="{{navItems}}" as="n" hint-placeholder-count="5"><a class="ej-glink" href="{{n.href}}" onClick="{{n.pick}}" aria-current="{{n.cur}}" style="color: {{n.color}}">{{n.label}}</a></sc-for>
+</div>
+<a class="ej-btn" href="#contact" style="justify-self: end; background: #D4FF3A; color: #0B0B0C; text-decoration: none; font-weight: 600; font-size: 14px; padding: 13px 22px; border-radius: 999px; min-height: 44px; box-sizing: border-box; display: inline-flex; align-items: center">Hire me</a>
+</div>
+</nav>
+
+<!-- HERO -->
+<div style="position: relative; overflow: clip; background: #05060A">
+<div class="ej-ps" aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none">
+<div class="ej-warp" style="position: absolute; inset: 0">
+<sc-for list="{{stars}}" as="s" hint-placeholder-count="0"><span class="ej-star" style="left: {{s.x}}%; top: {{s.y}}%; width: {{s.z}}px; height: {{s.z}}px; animation-delay: {{s.d}}s"></span></sc-for>
+<span class="ej-shoot"></span>
+</div>
+<div class="ej-earth" style="position: absolute; right: 5%; top: 6%; width: 64px; height: 64px; border-radius: 50%; box-shadow: 0 0 18px 3px rgba(90,160,255,.55), 0 0 60px rgba(90,160,255,.25)">
+<div style="position: absolute; inset: 0; border-radius: 50%; overflow: hidden; background: #2463C9">
+<div style="position: absolute; left: 8px; top: 10px; width: 22px; height: 16px; border-radius: 50% 40% 60% 45%; background: #3E9B4F; transform: rotate(-20deg)"></div>
+<div style="position: absolute; left: 14px; top: 24px; width: 12px; height: 18px; border-radius: 40% 60% 50% 50%; background: #3E9B4F; transform: rotate(15deg)"></div>
+<div style="position: absolute; left: 38px; top: 14px; width: 16px; height: 22px; border-radius: 55% 45% 40% 60%; background: #4FA85A; transform: rotate(10deg)"></div>
+<div style="position: absolute; left: 42px; top: 34px; width: 10px; height: 8px; border-radius: 50%; background: #C9A86A; transform: rotate(0deg)"></div>
+<div style="position: absolute; left: 2px; top: 36px; width: 26px; height: 4px; border-radius: 50%; background: rgba(255,255,255,.75); transform: rotate(-8deg)"></div>
+<div style="position: absolute; left: 26px; top: 6px; width: 28px; height: 4px; border-radius: 50%; background: rgba(255,255,255,.7); transform: rotate(12deg)"></div>
+<div style="position: absolute; left: 20px; top: 46px; width: 24px; height: 3px; border-radius: 50%; background: rgba(255,255,255,.6); transform: rotate(-4deg)"></div>
+<div style="position: absolute; inset: 0; border-radius: 50%; box-shadow: inset -18px -10px 16px rgba(3,6,20,.85), inset 4px 4px 10px rgba(255,255,255,.35)"></div>
+</div>
+</div>
+<div class="ej-pp" style="position: absolute; right: -140px; bottom: -220px; width: 560px; height: 560px">
+<div style="position: absolute; inset: 0; border-radius: 50%; overflow: hidden; background: #C9C7BF; box-shadow: 0 0 140px rgba(242,240,234,.22)">
+<div style="position: absolute; left: 60px; top: 150px; width: 260px; height: 200px; border-radius: 50%; background: #B4B2AA; opacity: .7"></div>
+<div style="position: absolute; left: 260px; top: 300px; width: 200px; height: 150px; border-radius: 50%; background: #B4B2AA; opacity: .6"></div>
+<div style="position: absolute; left: 120px; top: 110px; width: 90px; height: 80px; border-radius: 50%; background: #A9A79F; box-shadow: inset 10px 8px 0 #8F8D86, inset -2px -2px 0 #D8D6CF"></div>
+<div style="position: absolute; left: 300px; top: 70px; width: 60px; height: 54px; border-radius: 50%; background: #A9A79F; box-shadow: inset 7px 6px 0 #8F8D86, inset -2px -2px 0 #D8D6CF"></div>
+<div style="position: absolute; left: 230px; top: 230px; width: 130px; height: 118px; border-radius: 50%; background: #A9A79F; box-shadow: inset 14px 12px 0 #8F8D86, inset -2px -2px 0 #D8D6CF"></div>
+<div style="position: absolute; left: 90px; top: 300px; width: 70px; height: 64px; border-radius: 50%; background: #A9A79F; box-shadow: inset 8px 7px 0 #8F8D86, inset -2px -2px 0 #D8D6CF"></div>
+<div style="position: absolute; left: 380px; top: 260px; width: 50px; height: 46px; border-radius: 50%; background: #A9A79F; box-shadow: inset 6px 5px 0 #8F8D86, inset -2px -2px 0 #D8D6CF"></div>
+<div style="position: absolute; left: 330px; top: 380px; width: 84px; height: 76px; border-radius: 50%; background: #A9A79F; box-shadow: inset 10px 8px 0 #8F8D86, inset -2px -2px 0 #D8D6CF"></div>
+<div style="position: absolute; left: 170px; top: 420px; width: 46px; height: 42px; border-radius: 50%; background: #A9A79F; box-shadow: inset 5px 5px 0 #8F8D86, inset -2px -2px 0 #D8D6CF"></div>
+<div style="position: absolute; left: 60px; top: 190px; width: 36px; height: 34px; border-radius: 50%; background: #A9A79F; box-shadow: inset 4px 4px 0 #8F8D86, inset -2px -2px 0 #D8D6CF"></div>
+<div style="position: absolute; left: 420px; top: 160px; width: 30px; height: 28px; border-radius: 50%; background: #A9A79F; box-shadow: inset 4px 3px 0 #8F8D86, inset -2px -2px 0 #D8D6CF"></div>
+<div style="position: absolute; inset: 0; border-radius: 50%; box-shadow: inset -90px -60px 80px rgba(5,6,10,.75), inset 20px 20px 60px rgba(255,255,255,.25)"></div>
+</div>
+</div>
+</div>
+<div class="ej-pa" aria-hidden="true" style="position: absolute; inset: 0; pointer-events: none; z-index: 3">
+<sc-if value="{{useVideo}}" hint-placeholder-val="{{ false }}"><div class="ej-hd ej-m{{astroS}}"><video ref="{{setVid}}" src="{{clip}}" autoPlay="{{true}}" muted="{{true}}" playsInline="{{true}}" preload="auto" style="width: 100%; height: 100%; object-fit: contain; display: block"></video></div></sc-if>
+<sc-if value="{{useSprite}}" hint-placeholder-val="{{ false }}"><div class="ej-sp ej-v{{astroV}} ej-s{{astroS}}"></div></sc-if>
+</div>
+<header id="top" style="position: relative; z-index: 2; max-width: 1360px; margin: 0 auto; padding: 72px 32px 120px">
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #9A988F">
+<span style="display: inline-flex; align-items: center; gap: 8px; color: #D4FF3A"><span class="ej-pulse" style="width: 9px; height: 9px; border-radius: 50%; background: #D4FF3A; display: inline-block"></span>Available for new projects</span>
+<span>/</span><span>Independent consultant</span><span>/</span><span>Hayward, CA</span>
+</div>
+<h1 class="ej-ph" style="margin: 28px 0 0; font-family: Unbounded, sans-serif; font-weight: 900; font-size: clamp(64px, 13.5vw, 210px); line-height: 0.86; letter-spacing: -0.05em; text-transform: uppercase"><span class="ej-3dw">Eddie</span><br><span class="ej-3dl" style="color: #D4FF3A">John</span><span style="font-family: 'Instrument Serif', serif; font-style: italic; font-weight: 400; text-transform: none; letter-spacing: 0; color: #F2F0EA">.</span></h1>
+<div style="display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 40px; margin-top: 44px">
+<div style="flex: 1 1 520px; min-width: 0">
+<p style="margin: 0; font-family: 'Instrument Serif', serif; font-size: clamp(34px, 4vw, 58px); line-height: 1.05">I build <em style="color: #D4FF3A">{{word}}</em><br>that turn into revenue.</p>
+<p style="margin: 22px 0 0; max-width: 560px; font-size: 18px; line-height: 1.6; color: #B5B3AA">A decade of consultative sales meets full-stack AI building. I design the product, ship the code, and know exactly how it needs to sell.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 32px">
+<a class="ej-btn" href="#contact" style="background: #D4FF3A; color: #0B0B0C; text-decoration: none; font-weight: 600; font-size: 16px; padding: 18px 30px; border-radius: 999px">Start a project →</a>
+<a class="ej-btn" href="https://www.linkedin.com/in/EMJohn1" style="border: 1.5px solid #F2F0EA; color: #F2F0EA; text-decoration: none; font-weight: 600; font-size: 16px; padding: 16.5px 28px; border-radius: 999px">LinkedIn</a>
+</div>
+</div>
+
+</div>
+</header>
+</div>
+
+<!-- MARQUEE -->
+<div class="ej-tilt" style="background: #D4FF3A; color: #0B0B0C; transform: rotate(-2deg); margin: 24px -40px 0; padding: 22px 0; overflow: hidden; white-space: nowrap">
+<div class="ej-marq" style="display: inline-flex; gap: 48px; font-family: Unbounded, sans-serif; font-weight: 900; font-size: 40px; text-transform: uppercase; letter-spacing: -0.02em">
+<span>AI app builder</span><span>✶</span><span>Web developer</span><span>✶</span><span>Sales strategist</span><span>✶</span><span>Automation</span><span>✶</span><span>Licensed broker</span><span>✶</span>
+<span>AI app builder</span><span>✶</span><span>Web developer</span><span>✶</span><span>Sales strategist</span><span>✶</span><span>Automation</span><span>✶</span><span>Licensed broker</span><span>✶</span>
+</div>
+</div>
+
+<!-- STATS + ABOUT -->
+<section style="max-width: 1360px; margin: 0 auto; padding: 120px 32px 40px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1px; background: #2A2A2D; border: 1px solid #2A2A2D">
+<div class="ej-rise" style="background: #0B0B0C; padding: 36px 32px"><div style="font-family: Unbounded, sans-serif; font-weight: 900; font-size: 72px; color: #D4FF3A; line-height: 1">10+</div><div style="margin-top: 12px; font-size: 14px; color: #9A988F; text-transform: uppercase; letter-spacing: 0.12em">Years in sales &amp; ops</div></div>
+<div class="ej-rise" style="background: #0B0B0C; padding: 36px 32px"><div style="font-family: Unbounded, sans-serif; font-weight: 900; font-size: 72px; line-height: 1">2012</div><div style="margin-top: 12px; font-size: 14px; color: #9A988F; text-transform: uppercase; letter-spacing: 0.12em">Building for the web since</div></div>
+<div class="ej-rise" style="background: #0B0B0C; padding: 36px 32px"><div style="font-family: Unbounded, sans-serif; font-weight: 900; font-size: 72px; line-height: 1">06</div><div style="margin-top: 12px; font-size: 14px; color: #9A988F; text-transform: uppercase; letter-spacing: 0.12em">Recent launches below</div></div>
+</div>
+<p class="ej-rev" style="margin: 96px 0 0; max-width: 1180px; font-family: 'Instrument Serif', serif; font-size: clamp(32px, 3.6vw, 54px); line-height: 1.12">Most developers can build it. <span style="color: #77756E">Most salespeople can pitch it.</span> I do both — consultative selling, CRM and data-driven strategy, now fused with <em style="color: #D4FF3A">custom AI apps</em> that automate the busywork and grow the business.</p>
+</section>
+
+<!-- WORK -->
+<section id="work" style="position: relative; max-width: 1360px; margin: 0 auto; padding: 120px 32px 40px">
+<img class="ej-fly" src="./assets/4d463fcd88f351bf213d21de79b0739e.webp" alt="" aria-hidden="true" style="position: absolute; left: 0; top: 20px; width: 340px; z-index: 4; pointer-events: none">
+<div style="display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 16px; border-bottom: 1px solid #2A2A2D; padding-bottom: 24px">
+<h2 class="ej-rev" style="margin: 0; font-family: Unbounded, sans-serif; font-weight: 900; font-size: clamp(48px, 7vw, 104px); letter-spacing: -0.04em; text-transform: uppercase; line-height: 0.9">Selected<br><span style="font-family: 'Instrument Serif', serif; font-style: italic; font-weight: 400; text-transform: none; color: #D4FF3A">work</span></h2>
+<span style="font-size: 14px; color: #9A988F; text-transform: uppercase; letter-spacing: 0.12em">Hover a card. Click to visit.</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(380px, 1fr)); gap: 20px; margin-top: 40px">
+<sc-for list="{{projects}}" as="p" hint-placeholder-count="6">
+<div class="ej-rise" style="display: flex"><a class="ej-card" href="{{p.url}}" style="display: flex; flex-direction: column; justify-content: space-between; gap: 22px; flex: 1; min-height: 340px; box-sizing: border-box; padding: 32px; background: #151517; color: #F2F0EA; text-decoration: none; border-radius: 28px">
+<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 16px">
+<span class="ej-dim" style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #9A988F">{{p.cat}}</span>
+<span style="font-family: Unbounded, sans-serif; font-weight: 900; font-size: 56px; line-height: 0.8">{{p.n}}</span>
+</div>
+<div style="border-radius: 16px; overflow: hidden; background: #0B0B0C; border: 1px solid #2A2A2D; box-shadow: 0 18px 40px rgba(0,0,0,.35)"><div aria-hidden="true" style="display: flex; gap: 6px; padding: 9px 12px; background: #1C1C1F"><span style="width: 9px; height: 9px; border-radius: 50%; background: #FF6B5F"></span><span style="width: 9px; height: 9px; border-radius: 50%; background: #F5BF4F"></span><span style="width: 9px; height: 9px; border-radius: 50%; background: #61C454"></span></div><div style="aspect-ratio: 16 / 10; overflow: hidden"><img class="ej-shot" src="{{p.img}}" alt="Screenshot of {{p.name}} homepage" style="width: 100%; height: 100%; object-fit: cover; object-position: top; display: block"></div></div>
+<div>
+<div style="font-family: Unbounded, sans-serif; font-weight: 700; font-size: 32px; letter-spacing: -0.03em; line-height: 1.05">{{p.name}}</div>
+<p class="ej-dim" style="margin: 14px 0 0; font-size: 16px; line-height: 1.55; color: #B5B3AA">{{p.desc}}</p>
+<div style="margin-top: 22px; font-size: 14px; font-weight: 600">{{p.domain}} ↗</div>
+</div>
+</a></div>
+</sc-for>
+</div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" style="max-width: 1360px; margin: 0 auto; padding: 120px 32px 40px">
+<h2 class="ej-rev" style="margin: 0 0 40px; font-family: Unbounded, sans-serif; font-weight: 900; font-size: clamp(48px, 7vw, 104px); letter-spacing: -0.04em; text-transform: uppercase; line-height: 0.9">The <span style="font-family: 'Instrument Serif', serif; font-style: italic; font-weight: 400; text-transform: none; color: #D4FF3A">track</span> record</h2>
+<sc-for list="{{jobs}}" as="j" hint-placeholder-count="3">
+<div class="ej-row ej-slide" style="display: flex; flex-wrap: wrap; gap: 24px 48px; padding: 40px 16px; border-top: 1px solid #2A2A2D">
+<div style="flex: 0 0 220px; font-family: Unbounded, sans-serif; font-weight: 700; font-size: 18px; color: #D4FF3A">{{j.when}}</div>
+<div style="flex: 999 1 520px; min-width: 0">
+<div style="font-family: Unbounded, sans-serif; font-weight: 700; font-size: 30px; letter-spacing: -0.02em">{{j.role}}</div>
+<div style="margin-top: 6px; font-size: 13px; letter-spacing: 0.14em; text-transform: uppercase; color: #9A988F">{{j.org}}</div>
+<p style="margin: 16px 0 0; font-size: 17px; line-height: 1.6; color: #B5B3AA; max-width: 760px">{{j.text}}</p>
+</div>
+</div>
+</sc-for>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" style="max-width: 1360px; margin: 0 auto; padding: 120px 32px 40px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 20px">
+<div class="ej-rise" style="background: #F2F0EA; color: #0B0B0C; border-radius: 28px; padding: 40px">
+<div style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase">01 — Client &amp; revenue growth</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px">
+<sc-for list="{{skillsA}}" as="s" hint-placeholder-count="6"><span style="border: 1.5px solid #0B0B0C; border-radius: 999px; padding: 10px 18px; font-size: 16px; font-weight: 500">{{s}}</span></sc-for>
+</div>
+</div>
+<div class="ej-rise" style="background: #D4FF3A; color: #0B0B0C; border-radius: 28px; padding: 40px">
+<div style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase">02 — Operations &amp; technology</div>
+<div style="display: flex; flex-wrap: wrap; gap: 10px; margin-top: 28px">
+<sc-for list="{{skillsB}}" as="s" hint-placeholder-count="8"><span style="border: 1.5px solid #0B0B0C; border-radius: 999px; padding: 10px 18px; font-size: 16px; font-weight: 500">{{s}}</span></sc-for>
+</div>
+</div>
+</div>
+</section>
+
+<!-- GIVING BACK -->
+<section id="giving" style="max-width: 1360px; margin: 0 auto; padding: 120px 32px 40px">
+<h2 class="ej-rev" style="margin: 0 0 40px; font-family: Unbounded, sans-serif; font-weight: 900; font-size: clamp(48px, 7vw, 104px); letter-spacing: -0.04em; text-transform: uppercase; line-height: 0.9">Giving <span style="font-family: 'Instrument Serif', serif; font-style: italic; font-weight: 400; text-transform: none; color: #D4FF3A">back</span></h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 20px">
+<div class="ej-rise" style="border: 1px solid #2A2A2D; border-radius: 28px; padding: 36px; display: flex; flex-direction: column; gap: 16px">
+<div style="width: 60px; height: 60px; border-radius: 50%; background: rgba(225,29,72,.16); border: 1px solid #FB7185; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 30px rgba(225,29,72,.16)"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#FB7185" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"></path></svg></div>
+<div style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #D4FF3A">Favorite charity</div>
+<div style="font-family: Unbounded, sans-serif; font-weight: 700; font-size: 26px">We Love You USA</div>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #B5B3AA; flex: 1">A cause close to my heart — spreading love, support and resources across communities throughout the United States.</p>
+<a href="https://weloveuusa.org/" style="font-weight: 600; font-size: 15px">Visit site ↗</a>
+</div>
+<div class="ej-rise" style="border: 1px solid #2A2A2D; border-radius: 28px; padding: 36px; display: flex; flex-direction: column; gap: 16px">
+<div style="width: 60px; height: 60px; border-radius: 50%; background: rgba(5,150,105,.16); border: 1px solid #34D399; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 30px rgba(5,150,105,.16)"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#34D399" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18"></path><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6"></path><path d="M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"></path><line x1="10" y1="11" x2="10" y2="17"></line><line x1="14" y1="11" x2="14" y2="17"></line></svg></div>
+<div style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #D4FF3A">Community action</div>
+<div style="font-family: Unbounded, sans-serif; font-weight: 700; font-size: 26px">Join me for a cleanup</div>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #B5B3AA; flex: 1">I join local cleanups to keep our neighborhoods clean and beautiful. Want in? Reach out and let's make a difference together.</p>
+<a href="mailto:branding@eddiejohn.com?subject=Community%20Cleanup" style="font-weight: 600; font-size: 15px">Get involved →</a>
+</div>
+<div class="ej-rise" style="border: 1px solid #2A2A2D; border-radius: 28px; padding: 36px; display: flex; flex-direction: column; gap: 16px">
+<div style="width: 60px; height: 60px; border-radius: 50%; background: rgba(220,38,38,.16); border: 1px solid #F87171; display: flex; align-items: center; justify-content: center; box-shadow: 0 0 30px rgba(220,38,38,.16)"><svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="#F87171" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"></path><path d="M9.5 16.5a3 3 0 0 0 2.5 2"></path></svg></div>
+<div style="font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #D4FF3A">Save a life</div>
+<div style="font-family: Unbounded, sans-serif; font-weight: 700; font-size: 26px">Blood drives</div>
+<p style="margin: 0; font-size: 16px; line-height: 1.6; color: #B5B3AA; flex: 1">One donation can save up to three lives. Find an upcoming drive and join in — it matters more than you know.</p>
+<a href="mailto:branding@eddiejohn.com?subject=Blood%20Drive%20Info" style="font-weight: 600; font-size: 15px">Learn more →</a>
+</div>
+</div>
+</section>
+
+<!-- BUILD MINE -->
+<section style="max-width: 1360px; margin: 0 auto; padding: 120px 32px 40px">
+<div class="ej-grow" style="position: relative; background: #D4FF3A; color: #0B0B0C; border-radius: 40px; padding: clamp(40px, 6vw, 88px); display: flex; flex-wrap: wrap; gap: 48px; align-items: flex-end; justify-content: space-between">
+<div style="flex: 999 1 560px; min-width: 0">
+<img src="./assets/323361e0093e45db5e58ae13232c5bd1.webp" alt="" aria-hidden="true" style="position: absolute; right: 7%; top: -150px; width: 190px; pointer-events: none">
+<div style="font-size: 13px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase">Like this site?</div>
+<h2 class="ej-rev" style="margin: 18px 0 0; font-family: Unbounded, sans-serif; font-weight: 900; font-size: clamp(44px, 6.4vw, 96px); letter-spacing: -0.045em; line-height: 0.92; text-transform: uppercase">I'll build<br><span style="font-family: 'Instrument Serif', serif; font-style: italic; font-weight: 400; text-transform: none">yours.</span></h2>
+<p style="margin: 24px 0 0; max-width: 600px; font-size: 18px; line-height: 1.6">Freelancer, small business or consultant — fast, premium sites tailored to your brand. Custom design, real animation, mobile-ready, AI features, flat-rate pricing.</p>
+</div>
+<div style="flex: 1 1 260px; display: flex; flex-direction: column; gap: 12px; align-items: flex-start">
+<a class="ej-btn" href="mailto:branding@eddiejohn.com?subject=I%20Want%20a%20Website%20Like%20Yours" style="background: #0B0B0C; color: #D4FF3A; text-decoration: none; font-weight: 600; font-size: 17px; padding: 20px 32px; border-radius: 999px">Yes, build mine →</a>
+<span style="font-size: 13px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase">Free consultation · No commitment</span>
+</div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" style="max-width: 1360px; margin: 0 auto; padding: 120px 32px 80px; display: flex; flex-wrap: wrap; gap: 64px">
+<div style="flex: 1 1 420px; min-width: 0">
+<h2 class="ej-rev" style="margin: 0; font-family: Unbounded, sans-serif; font-weight: 900; font-size: clamp(48px, 6vw, 88px); letter-spacing: -0.045em; line-height: 0.92; text-transform: uppercase">Let's<br><span style="color: #D4FF3A">talk.</span></h2>
+<p style="margin: 24px 0 0; font-size: 18px; line-height: 1.6; color: #B5B3AA; max-width: 440px">Open to consulting engagements, advisory roles, AI builds and strategic partnerships.</p>
+<div style="display: flex; flex-direction: column; gap: 10px; margin-top: 32px; font-size: 18px; font-weight: 600">
+<a href="mailto:branding@eddiejohn.com">branding@eddiejohn.com</a>
+<a href="https://www.linkedin.com/in/EMJohn1">linkedin.com/in/EMJohn1 ↗</a>
+</div>
+<div style="position: relative; height: 400px; margin-top: 24px; overflow: clip; -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 70px); mask-image: linear-gradient(to bottom, transparent 0, #000 70px)"><img class="ej-chute" src="./assets/2f5ac269f97d079b30acc8377b08edae.webp" alt="" aria-hidden="true" style="position: absolute; left: 40px; bottom: 0; width: 230px"></div>
+</div>
+<form style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 18px">
+<sc-if value="{{sent}}" hint-placeholder-val="{{ false }}"><div style="background: #D4FF3A; color: #0B0B0C; border-radius: 20px; padding: 20px 24px; font-weight: 600">Thanks — your email app is opening with the message ready to send.</div></sc-if>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px">
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #9A988F">Your name<input type="text" style="background: #151517; border: 1px solid #2A2A2D; border-radius: 16px; padding: 18px; color: #F2F0EA; font-size: 17px; text-transform: none; letter-spacing: 0"></label>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #9A988F">Your email<input type="email" style="background: #151517; border: 1px solid #2A2A2D; border-radius: 16px; padding: 18px; color: #F2F0EA; font-size: 17px; text-transform: none; letter-spacing: 0"></label>
+</div>
+<label style="display: flex; flex-direction: column; gap: 8px; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: #9A988F">What are we building?<textarea rows="5" style="background: #151517; border: 1px solid #2A2A2D; border-radius: 16px; padding: 18px; color: #F2F0EA; font-size: 17px; resize: vertical; text-transform: none; letter-spacing: 0"></textarea></label>
+<button class="ej-btn" type="button" onClick="{{send}}" style="align-self: flex-start; background: #D4FF3A; color: #0B0B0C; border: 0; font-weight: 600; font-size: 17px; padding: 20px 36px; border-radius: 999px; cursor: pointer; font-family: Inter, sans-serif">Send message →</button>
+</form>
+</section>
+
+<!-- FOOTER -->
+<footer style="border-top: 1px solid #2A2A2D">
+<div style="max-width: 1360px; margin: 0 auto; padding: 40px 32px 48px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 24px">
+<div style="font-family: Unbounded, sans-serif; font-weight: 900; font-size: clamp(56px, 12vw, 180px); letter-spacing: -0.05em; line-height: 0.8; color: #1C1C1F" class="ej-fill">EDDIE JOHN</div>
+<div style="font-size: 13px; color: #9A988F; letter-spacing: 0.1em; text-transform: uppercase">© 2026 · Hayward, CA</div>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":6200}}'>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.state = { i: 0, sent: false, pass: 0, nav: -1 };
+    const ua = typeof navigator !== 'undefined' ? navigator.userAgent : '';
+    this.safari = /^((?!chrome|android|crios|fxios|edg).)*safari/i.test(ua);
+    this.clips = ['./assets/1666e6be5ad350ebccb386042ffa5dad.webm', './assets/d1072623ab73a90625cf26763b89e1a2.webm', './assets/07514a41abb2f08a9340ddfd3300a091.webm', './assets/f72b223d9329da3cd240b8e2c71e300e.webm'];
+    this.setVid = (el) => { this.vid = el; if (el) { el.muted = true; const p = el.play(); if (p && p.catch) p.catch(() => {}); } };
+    let seed = 7;
+    const rnd = () => { seed = (seed * 9301 + 49297) % 233280; return seed / 233280; };
+    this.stars = Array.from({ length: 90 }, () => ({ x: (rnd() * 100).toFixed(2), y: (rnd() * 100).toFixed(2), z: rnd() < 0.85 ? 2 : 3, d: (rnd() * 4).toFixed(2) }));
+  }
+  componentDidMount() {
+    this.t = setInterval(() => this.setState({ i: (this.state.i + 1) % 4 }), 1800);
+    this.a = setInterval(() => this.setState({ pass: (this.state.pass + 1) % 4 }), 11500);
+    this.kick();
+    this.spy();
+  }
+  spy() {
+    if (typeof IntersectionObserver === 'undefined' || typeof document === 'undefined') return;
+    const ids = ['work', 'experience', 'skills', 'giving', 'contact'];
+    this.io = new IntersectionObserver((es) => {
+      es.forEach((e) => { if (e.isIntersecting) { const i = ids.indexOf(e.target.id); this.setState({ nav: i }); } });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    ['top', ...ids].forEach((id) => { const el = document.getElementById(id); if (el) this.io.observe(el); });
+  }
+  kick() {
+    clearTimeout(this.k);
+    this.k = setTimeout(() => {
+      const v = this.vid || (typeof document !== 'undefined' && document.querySelector('.ej-hd video'));
+      if (!v) return;
+      v.muted = true; v.playsInline = true;
+      try { v.currentTime = 0; } catch (e) {}
+      const p = v.play(); if (p && p.catch) p.catch(() => {});
+    }, 60);
+  }
+  componentDidUpdate(prev, prevState) {
+    if (prevState && prevState.pass !== this.state.pass) this.kick();
+  }
+  componentWillUnmount() { clearInterval(this.t); clearInterval(this.a); clearTimeout(this.k); if (this.io) this.io.disconnect(); }
+  renderVals() {
+    const words = ['AI apps', 'websites', 'automations', 'sales systems'];
+    return {
+      word: words[this.state.i],
+      stars: this.stars,
+      pillX: (Math.max(this.state.nav, 0) * 100) + '%',
+      pillO: this.state.nav < 0 ? 0 : 1,
+      navItems: [['Work', '#work'], ['Experience', '#experience'], ['Skills', '#skills'], ['Giving back', '#giving'], ['Contact', '#contact']].map(([label, href], i) => ({ label, href, cur: this.state.nav === i ? 'true' : 'false', color: this.state.nav === i ? '#FFFFFF' : 'rgba(242,240,234,.78)', pick: () => this.setState({ nav: i }) })),
+      astroV: this.state.pass < 2 ? 'A' : 'B',
+      astroS: this.state.pass % 2,
+      useVideo: !this.safari,
+      useSprite: this.safari,
+      clip: this.clips[this.state.pass],
+      setVid: this.setVid,
+      sent: this.state.sent,
+      send: () => {
+        this.setState({ sent: true });
+        window.open('mailto:branding@eddiejohn.com?subject=Project%20inquiry%20from%20eddiejohn.com', '_blank');
+      },
+      projects: [
+        { n: '01', cat: 'AI platform', name: 'Logic Layer Labs', desc: 'AI-powered platform for modern teams — logic, layers and smart automation.', domain: 'logiclayerlabs.app', img: './assets/8b94960e2c379ae3f0fad13d408fb5f8.webp', url: 'https://logiclayerlabs.app/' },
+        { n: '02', cat: 'Productivity app', name: 'Todoora', desc: 'Clean, intuitive task management that keeps teams organized and productive.', domain: 'todoora.app', img: './assets/3bb2524ce65f82263f82702ad185a215.webp', url: 'https://www.todoora.app/' },
+        { n: '03', cat: 'Health & insurance', name: 'Go65 MediQ', desc: 'Healthcare navigation helping seniors find the right Medicare coverage with ease.', domain: 'go65mediq.com', img: './assets/0d6e650f3198cd963d76ad39a70cf6c3.webp', url: 'https://go65mediq.com/' },
+        { n: '04', cat: 'Business website', name: 'Pulidos GC Inc.', desc: 'General contracting site with services, portfolio and contact.', domain: 'pulidosgcinc.com', img: './assets/0fcf3ed32d5574b117359fa2744740d5.webp', url: 'https://www.pulidosgcinc.com/' },
+        { n: '05', cat: 'E-commerce', name: 'We Buy Comics', desc: 'Comic buying service connecting collectors with buyers — clean, fast, easy.', domain: 'webuycomics.org', img: './assets/ec1009510d88937493da1e655fe4b220.webp', url: 'https://webuycomics.org/' },
+        { n: '06', cat: 'Keynote speaker', name: 'Dr. Vincent Njoku', desc: 'Speaker site for a medical scientist and AI innovator — from exhaustion to excellence.', domain: 'drvincentnjoku.com', img: './assets/89f80fccfa80e8334270eab711d0bd1e.webp', url: 'https://www.drvincentnjoku.com/' }
+      ],
+      jobs: [
+        { when: '2024 — Now', role: 'AI Solutions & App Builder', org: 'Independent practice · Remote', text: 'Custom AI-powered apps built on large language models that automate workflows and sharpen decisions. Full-stack web and mobile builds, AI integration strategy across sales, ops and customer engagement.' },
+        { when: '2018 — Now', role: 'Licensed Health Insurance Broker', org: 'eHealth Insurance · Remote', text: 'In-depth needs analysis and tailored policy recommendations for a diverse client base. Long-term relationships, high retention, and complex coverage made simple.' },
+        { when: '2012 — Now', role: 'Web Developer & Digital Consultant', org: 'Freelance · Remote', text: 'Responsive, mobile-first websites for private clients and small businesses — turning digital needs into sites that sharpen brand identity, with ongoing support and security.' }
+      ],
+      skillsA: ['Consultative selling', 'Negotiation', 'Lead generation', 'Account management', 'Customer retention', 'CRM navigation'],
+      skillsB: ['AI app development', 'LLM automation', 'Web development', 'Data analysis', 'Process improvement', 'Advanced Excel', 'Google Workspace', 'Word & PowerPoint']
+    };
+  }
+}
+</script>
+</body>
+</html>
