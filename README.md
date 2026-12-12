@@ -17,9 +17,8 @@ The three versions link to each other from the version menu, exactly as built.
 
 ## Assets
 
-The `assets/` folder (124 images/videos, ~13 MB) is part of the site and is
-deployed to Cloudflare with these files, but binary files are not stored in
-this GitHub repo — Muse's GitHub connection can only push text files (same
-setup as the gomez-plumbing repo). The complete site, assets included, is in
-the master export `Eddie John website redesign-project.zip` (Claude project
-export, Dec 11, 2026).
+The `assets/` folder (124 images/videos, ~13 MB) is stored in this repo, and
+Cloudflare Pages deploys the site from this repo — every push to `main`
+rebuilds https://eddiejohn.com. The master export `Eddie John website
+redesign-project.zip` (Claude project export, Dec 11, 2026) is the original
+design source.
