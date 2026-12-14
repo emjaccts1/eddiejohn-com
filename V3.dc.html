@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Eddie John — Office version</title>
 <script src="./_runtime/react.js"></script>
 <script src="./_runtime/react-dom.js"></script>
@@ -39,6 +40,8 @@ a{color:inherit}a:hover{color:inherit}
 .v3-vl{display:inline-flex;align-items:center;gap:7px;min-height:30px;padding:0 13px;border-radius:999px;font-size:12px;font-weight:700;text-decoration:none;white-space:nowrap;color:#e9e2ff;border:1px solid rgba(240,236,255,.22)}.v3-vl:hover{color:#ffaa1d;border-color:#ffaa1d}
 .v3-von{background:linear-gradient(120deg,#ffaa1d,#ff2fb3);color:#fff;border-color:transparent}.v3-von:hover{color:#fff}
 .v3-tl:hover{color:var(--text)}
+@media (max-width:760px){.v3-hero{padding-top:410px!important;min-height:0!important}.v3-draghint{display:none}.v3-shade{display:none}.v3-mfade{display:block!important;position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,10,22,.6) 0,rgba(14,10,22,0) 110px,rgba(14,10,22,0) 300px,#0e0a16 410px)}.v3-chap{align-items:flex-end!important;padding-top:400px!important;padding-bottom:40px!important}.v3-chap .v3-card{padding:22px!important;background:#1a1429!important;opacity:1!important;transform:none!important;backdrop-filter:none!important;-webkit-backdrop-filter:none!important}.v3-chap .v3-card img{height:130px!important}.v3-endstop{padding-top:400px!important}}
+@media (max-width:560px){.v3-navcta{display:none!important}}
 @media (max-width:760px){.v3-wm{display:none!important}.v3-lnk{padding:8px 7px;font-size:12.5px}.v3-proc,.v3-toy,.v3-about,.v3-contact{grid-template-columns:1fr!important}}
 @media (prefers-reduced-motion:reduce){.rv,.wr .w{opacity:1;transform:none;transition:none}.v3-blob{transition:none}.v3-trail{display:none}}
 </style>
@@ -64,6 +67,7 @@ a{color:inherit}a:hover{color:inherit}
 <img src="./assets/d59c26cfc0f4fc12af10964a3bc67a39.webp" alt="" style="width: 1920px; height: 1280px; display: block; transform: scaleX(-1)">
 </div>
 <div class="v3-shade" style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(14,10,22,.94) 0%, rgba(14,10,22,.7) 30%, rgba(14,10,22,.12) 48%, rgba(14,10,22,0) 60%)"></div>
+<div class="v3-mfade" style="display: none"></div>
 <div class="v3-glow" style="position: absolute; left: 0; top: 0; width: 520px; height: 420px; margin: -210px 0 0 -260px; border-radius: 50%; background: radial-gradient(closest-side, var(--accent), transparent); opacity: .18; mix-blend-mode: screen; transition: background .6s"></div>
 <div class="v3-lap" style="position: absolute; left: 0; top: 0; width: 927px; height: 735px; transform-origin: 463px 367px">
 <canvas class="v3-cv" width="927" height="735" style="position: absolute; left: 0; top: 0; width: 927px; height: 735px; filter: drop-shadow(0 30px 28px rgba(0,0,0,.6))"></canvas>
@@ -85,7 +89,7 @@ a{color:inherit}a:hover{color:inherit}
 <div class="v3-goo" style="opacity: {{gooOn}}"><span class="v3-blob v3-trail" style="left: {{trailL}}px"></span><span class="v3-blob" style="left: {{blobL}}px; width: {{blobW}}px"></span></div>
 <sc-for list="{{nav}}" as="n" hint-placeholder-count="4"><a class="v3-lnk" href="{{n.href}}" onClick="{{n.pick}}" aria-current="{{n.cur}}" style="color: {{n.color}}; font-weight: {{n.weight}}">{{n.label}}</a></sc-for>
 </div>
-<a class="v3-pill" href="mailto:branding@eddiejohn.com?subject=Free%20Consultation%20%E2%80%94%20New%20Website" style="padding: 10px 20px; font-size: 14px; min-height: 44px; white-space: nowrap">Free Consultation</a>
+<a class="v3-pill v3-navcta" href="mailto:branding@eddiejohn.com?subject=Free%20Consultation%20%E2%80%94%20New%20Website" style="padding: 10px 20px; font-size: 14px; min-height: 44px; white-space: nowrap">Free Consultation</a>
 </div>
 </nav>
 
@@ -105,7 +109,7 @@ a{color:inherit}a:hover{color:inherit}
 
 </div>
 <p style="font-size: 14px; color: #cfc4ec; font-weight: 600; margin: 16px 0 0; text-shadow: 0 2px 12px rgba(0,0,0,.6)">Free consultation, no commitment. Based in Hayward — working with businesses across the Bay Area and beyond.</p>
-<p aria-hidden="true" style="position: absolute; right: 24px; bottom: 44px; margin: 0; font-size: 12px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: #9d90c4; text-shadow: 0 2px 10px rgba(0,0,0,.6)">Drag to turn · Scroll to tour</p>
+<p class="v3-draghint" aria-hidden="true" style="position: absolute; right: 24px; bottom: 44px; margin: 0; font-size: 12px; font-weight: 800; letter-spacing: 0.16em; text-transform: uppercase; color: #9d90c4; text-shadow: 0 2px 10px rgba(0,0,0,.6)">Drag to turn · Scroll to tour</p>
 <p style="margin: 30px 0 0; display: flex; align-items: center; gap: 12px; color: #9d90c4; font-size: 12px; font-weight: 800; letter-spacing: 0.18em; text-transform: uppercase">Scroll — the tour starts<span style="height: 1px; width: 64px; background: linear-gradient(90deg, var(--accent), transparent)"></span></p>
 </section>
 
@@ -321,14 +325,15 @@ class Component extends DCLogic {
       const svc = document.getElementById('services');
       const dim = svc ? Math.min(1, Math.max(0, (y - (top(svc) - window.innerHeight)) / window.innerHeight)) : 0;
       const vw = window.innerWidth, stEl = q('stEl', '.v3-stage'), stH = stEl ? stEl.offsetHeight : window.innerHeight;
-      const sc = stH / 1280, fx = lerp(A.fx, B.fx, f) + m.sx * 0.008, fy = lerp(A.fy, B.fy, f) + m.sy * 0.006, z = lerp(A.z, B.z, f);
+      const mob = vw < 760, sc = stH / 1280, fx = (mob ? 0.5 + (lerp(A.fx, B.fx, f) - 0.5) * 0.08 : lerp(A.fx, B.fx, f)) + m.sx * 0.008, fy = lerp(A.fy, B.fy, f) + m.sy * 0.006, z = mob ? 1 + (lerp(A.z, B.z, f) - 1) * 0.3 : lerp(A.z, B.z, f);
       const bgS = Math.max(sc, vw / 1920), bgW = 1920 * bgS;
       const bgX = -bgW - (bgW - vw) / 2 + (0.6 - fx) * vw * 0.22;
       const bright = dim > 0 ? 'brightness(' + (1 - dim * 0.4).toFixed(3) + ')' : '';
       const bg = q('bgEl', '.v3-bg');
       if (bg) { bg.style.transform = 'translate(' + bgX.toFixed(1) + 'px,-50%) scale(' + bgS.toFixed(4) + ')'; bg.style.filter = bright; }
-      const S = Math.min(vw * 0.5, stH * 0.95) * z / 900;
-      const cx = fx * vw, cy = fy * stH + (reduce ? 0 : Math.sin(t * 0.8) * 6);
+      const S = (mob ? Math.min(vw * 1.02, stH * 0.48) : Math.min(vw * 0.5, stH * 0.95)) * z / 900;
+      const cx = fx * vw, cy = (mob ? 96 + 300 * S : fy * stH) + (reduce ? 0 : Math.sin(t * 0.8) * (mob ? 3 : 6));
+      if (bg && mob) bg.style.transform = 'translate(' + bgX.toFixed(1) + 'px,calc(-50% - ' + (0.58 * stH - cy).toFixed(1) + 'px)) scale(' + bgS.toFixed(4) + ')';
       const lap = q('lapEl', '.v3-lap');
       if (lap) { lap.style.transform = 'translate(' + (cx - 463).toFixed(1) + 'px,' + (cy - 367).toFixed(1) + 'px) scale(' + S.toFixed(4) + ')'; lap.style.filter = bright; }
       const gl = q('glEl', '.v3-glow'); if (gl) gl.style.transform = 'translate(' + cx.toFixed(1) + 'px,' + (cy - 90 * S).toFixed(1) + 'px) scale(' + (S * 1.8).toFixed(3) + ')';
